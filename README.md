@@ -16,3 +16,10 @@ Coming soon!
 
 ## Contact
 GitHub: https://github.com/vaikundaramya-7
+## Currently Learning
+
+- Java Programming
+- Full Stack Development
+- React
+- Spring Boot
+- Database Management
